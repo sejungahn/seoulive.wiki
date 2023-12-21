@@ -502,7 +502,7 @@ public class FaqServiceImpl implements FaqService, InitializingBean, DisposableB
 ----
 
 ## ✔️ 게시글 여러개 한번에 삭제
-게시글 마다 있는 체크 박스를 여러개 클릭 후 하단 삭제 버튼을 누르면 alert창에 글번호와 함께 삭제 여부확인
+* 게시글 마다 있는 체크 박스를 여러개 클릭 후 하단 삭제 버튼을 누르면 alert창에 글번호와 함께 삭제 여부확인
 
 ### 💻 code
 <details>
@@ -637,6 +637,7 @@ $(document).on('click', '#removeBtn', function(e) {
 ```
 
 </details>
+
 ### 📷 View
 <details>
 <summary>Image</summary>
@@ -648,7 +649,7 @@ $(document).on('click', '#removeBtn', function(e) {
 -----
 
 ## ✔️ 글 제목 클릭 시 글 내용 노출
-게시물 제목을 클릭하면 게시물 내용이 바로 보임 토글로 보였다 안보였다 함.
+* 게시물 제목을 클릭하면 게시물 내용이 바로 보임 토글로 보였다 안보였다 함.
 ### 💻 code
 <details>
 <summary>faq.js</summary>
@@ -691,7 +692,7 @@ $(function(){
 -----
 
 ## ✔️ 카테고리 메뉴 탭 클릭 시 해당 카테고리 게시물만 노출
-탭 클릭시 해당 카테고리만 페이지 새로고침 안되고 노출됨
+* 탭 클릭시 해당 카테고리만 페이지 새로고침 안되고 노출됨
 
 ### 💻 code
 <details>
@@ -753,9 +754,9 @@ function searchByCategory(category, page) {
 -------
 
 ## ✔️ 페이지 넘기기
-게시물이 10개가 넘어가면 화면에 노출이 되지 않고 페이지를 넘어가야함
-편리를 위해 이전페이지 다음페이지 버튼 제공 
-페이지 또한 새로고침 되지 않고 클릭 시 바로 화면에 나타남
+* 게시물이 10개가 넘어가면 화면에 노출이 되지 않고 페이지를 넘어가야함
+* 편리를 위해 이전페이지 다음페이지 버튼 제공 
+* 페이지 또한 새로고침 되지 않고 클릭 시 바로 화면에 나타남
 
 ### 💻 code
 <details>
